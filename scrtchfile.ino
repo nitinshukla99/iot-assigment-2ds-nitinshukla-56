@@ -1,4 +1,6 @@
-void sutup() {
+//@owner nitin shukla
+
+void setup() {
   // Intentionally left blank
 }   
 void loop() {
